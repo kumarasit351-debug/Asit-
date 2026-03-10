@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Princess ❤️</title>
+
+<style>
+
+body{
+text-align:center;
+font-family:Arial;
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+color:white;
+padding-top:100px;
+overflow:hidden;
+}
+
+button{
+padding:15px 30px;
+font-size:18px;
+background:#ff0040;
+border:none;
+color:white;
+border-radius:10px;
+cursor:pointer;
+}
+
+#message{
+display:none;
+font-size:24px;
+margin-top:30px;
+}
+
+.heart{
+position:absolute;
+font-size:20px;
+color:red;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>🎉 Happy Birthday Princess 🎉</h1>
+
+<button onclick="showLove()">Click Here Princess ❤️</button>
+
+<div id="message">
+<p>
+You are the most special person in my life 💖<br><br>
+May your day be filled with happiness and love.<br><br>
+✨ I Love You Princess ✨
+</p>
+</div>
+
+<script>
+
+function showLove(){
+
+document.getElementById("message").style.display="block";
+
+for(let i=0;i<40;i++){
+
+let heart=document.createElement("div");
+heart.innerHTML="❤️";
+heart.className="heart";
+
+heart.style.left=Math.random()*window.innerWidth+"px";
+heart.style.top=Math.random()*window.innerHeight+"px";
+
+document.body.appendChild(heart);
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
